@@ -634,6 +634,22 @@ nav a:hover{
   line-height:1.5;
 }
 
+.work-co a{color:inherit;text-decoration:underline;text-underline-offset:3px;}
+
+/* career: main track and side track */
+#career{border-bottom:5px solid var(--steel);}
+.career-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:48px;
+  padding:56px 24px 32px;
+}
+.career-grid h3{font-weight:400;}
+.side-track .work-entry{border-left-color:var(--volt);}
+.side-track .work-co{color:var(--volt);}
+body.recruiter #career{border-bottom:2px solid #ccc;}
+@media(max-width:900px){.career-grid{grid-template-columns:1fr;gap:24px;padding:44px 16px 24px;}}
+
 /* ═══════════════════════════════════════
    SECTION 3: PROJECTS
    ═══════════════════════════════════════ */
@@ -1624,7 +1640,8 @@ body.recruiter .copy-btn:hover{background:#e8e8e8;}
   <div class="nav-links">
     <a href="#hero" data-section="HOME">HOME</a>
     <a href="#about" data-section="ABOUT">ABOUT</a>
-    <a href="#projects" data-section="WORK">WORK</a>
+    <a href="#career" data-section="CAREER">CAREER</a>
+    <a href="#projects" data-section="PROJECTS">PROJECTS</a>
     <a href="#skills" data-section="STACK">STACK</a>
     <a href="#certs" data-section="CERTS">CERTS</a>
     <a href="#contact" data-section="CONTACT">CONTACT</a>
@@ -1718,13 +1735,25 @@ body.recruiter .copy-btn:hover{background:#e8e8e8;}
         <div class="about-edu-title" style="color:var(--steel);">IELTS 6.5 · APS CERTIFIED</div>
         <div class="about-edu-detail">IELTS Jul 2025 · APS Nov 2025</div>
       </div>
+    </div>
+  </div>
+</section>
 
-      <div style="margin-top:24px;border-top:1px solid #333;padding-top:20px;">
-        <div class="work-entry sf-slide" style="--delay:.15s">
+<div class="panel-gutter-cyan"></div>
+
+<!-- CAREER -->
+<section id="career">
+  <div class="projects-header sf-reveal">
+    THE DAY JOB<br>AND THE SIDE TRACK
+  </div>
+  <div class="career-grid">
+    <div>
+      <h3 class="skill-cluster-label">Main track</h3>
+        <div class="work-entry sf-slide" style="--delay:.1s">
           <div class="work-co">BYTRONIC AUTOMATION</div>
           <div class="work-role">Vision Engineering Intern · Bromsgrove / hybrid</div>
           <div class="work-date">DEC 2026 – NOW</div>
-          <div class="work-desc">Software side of industrial machine vision systems: edge AI cameras, inspection software and line integration. Part-time alongside the MSc.</div>
+          <div class="work-desc">Software side of industrial machine vision: edge AI cameras that check products on a line, and the hub software that runs them. Part-time alongside the MSc.</div>
         </div>
         <div class="work-entry sf-slide" style="--delay:.2s">
           <div class="work-co">QbytX</div>
@@ -1753,7 +1782,63 @@ body.recruiter .copy-btn:hover{background:#e8e8e8;}
           <div class="work-role">AI Intern</div>
           <div class="work-date">JUN – AUG 2022</div>
         </div>
-      </div>
+    </div>
+    <div class="side-track">
+      <h3 class="skill-cluster-label">Side track</h3>
+        <div class="work-entry sf-slide" style="--delay:.1s">
+          <div class="work-co">HOME LAB</div>
+          <div class="work-role">Lancer in India, Stella in Guildford</div>
+          <div class="work-date">ONGOING</div>
+          <div class="work-desc">Self-hosted services and local models on two small machines, joined by Tailscale. Most of the projects below started here.</div>
+        </div>
+        <div class="work-entry sf-slide" style="--delay:.1s">
+          <div class="work-co"><a href="https://github.com/023b/stella" target="_blank" rel="noopener">STELLA</a></div>
+          <div class="work-role">Desktop assistant for Linux</div>
+          <div class="work-date">NOV 2026</div>
+          <div class="work-desc">Turns the Copilot key into my own assistant: tap to type, hold to talk, answered by a local model.</div>
+        </div>
+        <div class="work-entry sf-slide" style="--delay:.1s">
+          <div class="work-co"><a href="https://github.com/023b/readaloud" target="_blank" rel="noopener">READALOUD</a></div>
+          <div class="work-role">Text to speech, offline</div>
+          <div class="work-date">NOV 2026</div>
+          <div class="work-desc">Reads any text or code out loud on your own machine, in English and Tamil.</div>
+        </div>
+        <div class="work-entry sf-slide" style="--delay:.1s">
+          <div class="work-co"><a href="https://github.com/023b/sophon" target="_blank" rel="noopener">SOPHON</a></div>
+          <div class="work-role">Multi-agent runner</div>
+          <div class="work-date">NOV 2026</div>
+          <div class="work-desc">One lead agent running a team you can watch, including 120B models on a 16 GB memory budget.</div>
+        </div>
+        <div class="work-entry sf-slide" style="--delay:.1s">
+          <div class="work-co"><a href="https://github.com/023b/stella80" target="_blank" rel="noopener">STELLA-80</a></div>
+          <div class="work-role">Study vault</div>
+          <div class="work-date">OCT 2026</div>
+          <div class="work-desc">Turns lecture files into searchable notes with local models.</div>
+        </div>
+        <div class="work-entry sf-slide" style="--delay:.1s">
+          <div class="work-co"><a href="https://github.com/023b/genai-trust-toolkit" target="_blank" rel="noopener">GENAI TRUST TOOLKIT</a></div>
+          <div class="work-role">LLM safety tools</div>
+          <div class="work-date">AUG 2026</div>
+          <div class="work-desc">Grounding heatmap, prompt injection firewall, cost router and reasoning debugger.</div>
+        </div>
+        <div class="work-entry sf-slide" style="--delay:.1s">
+          <div class="work-co"><a href="https://github.com/023b/DistriMedQA-Cluster" target="_blank" rel="noopener">DISTRIBUTED HEALTHCARE QA</a></div>
+          <div class="work-role">Distributed inference</div>
+          <div class="work-date">APR 2026</div>
+          <div class="work-desc">Multi-node question answering, built to learn how the pieces fit.</div>
+        </div>
+        <div class="work-entry sf-slide" style="--delay:.1s">
+          <div class="work-co"><a href="https://github.com/023b/Shendu.ai" target="_blank" rel="noopener">SHENDU.AI</a></div>
+          <div class="work-role">Offline LLM</div>
+          <div class="work-date">AUG 2025</div>
+          <div class="work-desc">Mistral 7B on a CPU, to see what quantization costs.</div>
+        </div>
+        <div class="work-entry sf-slide" style="--delay:.1s">
+          <div class="work-co">EEG AND QUANTUM ML</div>
+          <div class="work-role">First research-style projects</div>
+          <div class="work-date">FROM MAR 2025</div>
+          <div class="work-desc">A motor imagery pipeline and a variational quantum classifier. Both are written up below.</div>
+        </div>
     </div>
   </div>
 </section>
